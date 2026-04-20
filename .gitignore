@@ -1,0 +1,16 @@
+# Go build output
+/claudx
+/bin/
+*.exe
+*.test
+*.out
+
+# Editors
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Claudx runtime state
+debug.log
